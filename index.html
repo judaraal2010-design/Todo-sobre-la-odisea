@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>La Odisea</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    
+    <style>
+      :root {
+        --primary-bg: rgb(32, 0, 0);
+        --header-bg: crimson;
+        --text-main: antiquewhite;
+        --accent: chocolate;
+        --danger-bg: crimson;
+      }
+      
+    * {
+        box-sizing: border-box;
+      }
+      
+      body {
+        background-color: var(--primary-bg) !important;
+        color: var(--text-main) !important;
+      }
+      
+      .navbar-danger {
+        background-color: var(--header-bg) !important;
+      }
+      
+      .table-dark th {
+        background-color: #000 !important;
+      }
+      
+      .card-dark {
+        background-color: rgba(0,0,0,0.8);
+        border-color: crimson;
+        color: var(--text-main);
+      }
+      
+    * {
+        box-sizing: border-box; /* Modelo de caja: border-box incluye padding y border en el ancho total */
+    }
+      
+    body {
+        background-color: rgb(32, 0, 0);
+        color: antiquewhite;
+        text-align: center;
+        padding: 20px; /* Padding: espacio interno */
+        margin: 0; /* Margin: espacio externo */
+        position: relative; /* Posición relativa para contener elementos absolutos */
+    }
+      
+    .A {
+        background-color: crimson;
+        padding: 10px; /* Padding interno */
+        margin-top: 40px; /* Margin superior */
+        border: 2px solid white; /* Border: borde alrededor */
+    }
+
+    #titulillo {
+        font-size:xx-large;
+        font-family: 'Lucida Handwriting', cursive;
+        color: rgb(255, 255, 255);
+        text-shadow: rgb(255, 0, 0) 1px 1px 2px, rgb(255, 0, 0) 2px 2px 4px, rgb(255, 0, 0) 3px 3px 6px;
+        background-color: crimson;
+        position: sticky; /* Posición sticky: se pega al top al hacer scroll */
+        top: 0;
+        z-index: 10;
+        padding: 10px;
+        margin: 0;
+    }
+
+    p {
+        font-size:larger;
+        font-family:sans-serif ;
+        margin: 20px 0; /* Margin vertical */
+        padding: 10px; /* Padding interno */
+    }
+
+    .L {
+        font-size:larger;
+        font-family:monospace;
+        color:aliceblue;
+        margin-left: 20px; /* Margin izquierdo para indentación */
+    }
+
+    h1, h2, h3 {
+        color:chocolate;
+        font-family: fantasy;
+        text-shadow: rgb(255, 255, 255) 1px 1px 2px, rgb(255, 255, 255) 2px 2px 4px, rgb(255, 255, 255) 3px 3px 6px;
+        font-weight: bold;
+          text-decoration: underline;
+        margin: 20px 0; /* Margin vertical */
+        padding: 10px; /* Padding interno */
+    }
+
+    .ta {
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        font-size:large;
+    }
+
+        table {
+        border-collapse: collapse; /* Une los bordes para que no se dupliquen */
+        margin: 80px auto; /* Centra la tabla horizontalmente */
+        width: 96%;
+        position: relative; /* Posición relativa para contexto */
+    }
+    th, td {
+        border: 1px solid rgb(255, 255, 255); /* Línea negra alrededor de cada celda */
+        padding: 8px;
+        text-align: center;
+    }
+    th {
+        background-color: #000000; /* Color de fondo para encabezados */
+    }
+
+    .V {
+            background-color: crimson;
+            color:aliceblue;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            font-size: medium;
+            text-decoration: none; /* Elimina el subrayado */
+            border-radius: 5px; /* Bordes redondeados */
+            padding: 10px 20px; /* Espaciado interno */
+            margin: 5px; /* Margin entre botones */
+            display: inline-block; /* Para que se comporten como bloques inline */
+            position: relative; /* Posición relativa para hover effects */
+        }
+
+    nav {
+        position: relative; /* Permite ajustes sutiles de posición */
+        margin: 20px 0; /* Margen para separar del header */
+    }
+
+    /* Acción :hover solicitada */
+    nav .V:hover, nav button:hover {
+        background-color: rgb(0, 200, 255);
+        color: rgb(0, 47, 79);
+        transform: translateY(-3px);
+        position: relative; /* Para el transform */
+    }
+
+  .int {
+    margin-bottom: 110px; /* Espacio extra después de cada párrafo */
+  }
+
+  section {
+    margin: 40px 0; /* Agrega margen vertical a la sección para separar del nav y footer */
+    padding: 20px; /* Padding interno */
+    position: relative; /* Contexto para elementos absolutos */
+  }
+
+  article {
+    margin-bottom: 30px; /* Espacio entre artículos */
+    padding: 15px; /* Padding interno */
+    border: 1px solid rgba(255,255,255,0.2); /* Border sutil */
+  }
+
+  #INFO {
+    color: #3f0000;
+    font-size: large;
+  }
+
+  img {
+    display: block; /* Para que margin auto funcione */
+    margin: 20px auto; /* Centra la imagen horizontalmente y agrega margen vertical */
+    padding: 10px; /* Padding interno */
+    border: 2px solid white; /* Border */
+    position: relative; /* Posición relativa */
+  }
+
+  #S2.card-title {
+    color: chocolate !important;
+    text-shadow: rgb(255, 255, 255) 1px 1px 2px, rgb(255, 255, 255) 2px 2px 4px, rgb(255, 255, 255) 3px 3px 6px !important;
+    font-weight: bold !important;
+    text-decoration: underline !important;
+  }
+    </style>
+</head>
+<body class="bg-dark text-light">
+  <div class="container-fluid px-4 py-3 theme-dark">
+<nav class="navbar navbar-expand-lg navbar-danger fixed-top shadow-lg" id="titulillo">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold fs-1" href="#">LA ODISEA - HEADER</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item mx-2"><a class="nav-link V btn btn-danger fs-6 fw-bold text-white" href="#S1">IR AL SUBTEMA 1</a></li>
+        <li class="nav-item mx-2"><a class="nav-link V btn btn-danger fs-6 fw-bold text-white" href="#tabla">IR A LA TABLA</a></li>
+        <li class="nav-item mx-2"><a class="nav-link V btn btn-danger fs-6 fw-bold text-white" href="#S2">IR AL SUBTEMA 2</a></li>
+        <li class="nav-item mx-2"><a class="nav-link V btn btn-danger fs-6 fw-bold text-white" href="#INFO">IR A LA INFORMACIÓN DEL AUTOR</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="pt-5"></div> <!-- Spacer for fixed navbar -->
+<div class="container mt-3">
+  <div class="alert alert-warning alert-dismissible fade show" role="alert">
+    <strong>Framework Bootstrap:</strong> Usado mediante componentes (navbar, cards, tablas, etc.).
+    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+  </div>
+</div>
+<section class="container-xl my-5">
+  <div class="row justify-content-center">
+<h1> <em>  MOTIVACIÓN DE CREACIÓN  </em> </h1>
+
+<div class="col-lg-10 mx-auto">
+  <article class="card card-dark shadow-lg mb-5 border-danger">
+    <div class="card-body p-5">
+       <p class="int lead"> la odisea es un poema épico griego atribuido a Homero <br>
+        que narra el regreso del héroe griego Odiseo a su hogar en Ítaca después de la guerra de Troya. <br>
+         La obra se compone de 24 cantos <br>
+        y es considerada una de las obras literarias más importantes de la antigüedad clásica.<br> 
+        La odisea explora temas como la astucia, la perseverancia, la hospitalidad y el destino <br>
+        además ha influido en numerosas obras literarias posteriores.  </p>
+    </div>
+  </article>
+
+<article>
+    <h2 id="S1"> <em>  ESTRUCTURA DE LA ODISEA  </em> </h2>
+    <p class="int"> La odisea se divide en 24 cantos que relatan las aventuras de odiseo durante su regreso a itaca después de la guerra de Troya<br>
+        La estructura de la odisea se puede dividir en tres partes: </p>
+    <ul class="int">
+        <li class="L">La primera parte (cantos 1-4) se centra en la situación en itaca durante la ausencia de odiseo y la llegada de su hijo telémaco a buscar noticias de su padre.</li>
+        <li class="L">La segunda parte (cantos 5-12) narra las aventuras de odiseo en su viaje de regreso a itaca, incluyendo encuentros con monstruos como el cíclope polifemo, la maga circe y las sirenas.</li>
+        <li class="L">La tercera parte (cantos 13-24) describe el regreso de odiseo a itaca, su reunión con su esposa penélope y la venganza contra los pretendientes que habían invadido su hogar.</li>
+    </ul>
+
+<div class="table-responsive shadow-lg rounded">
+  <table id="tabla" class="table table-dark table-striped table-hover table-bordered mb-0">
+    <thead>
+    <tr>
+         <th class="ta">  CANTOS 1-4 (Telemaquia)  </th>
+         <th class="ta">  CANTOS 5-8 (Liberación y Feaceos)  </th>
+         <th class="ta">  CANTOS 9-12 (El gran relato)  </th>
+         <th class="ta">  CANTOS 13-20 (Infiltración en el palacio)  </th>
+         <th class="ta">  CANTOS 21-24 (el desenlace y la paz)  </th>
+    </tr>
+    </thead>
+    <tr>
+
+        <td>  Estos primeros canticos son conocidos como la telemaquia, esto debido a que el protagonista no es Odiseo, sino que es Telémaco, el canto 1 inicia después de 10 años de la conquista de Troya, todos los heroes lograron volver a su hogar excepto Odiseo, el cual está cautivo por la ninfa Calipso, mientras esto sucede Atenea aprovecha la ausencia de Poseidón para pedirle a Zeus que deje libre a Odiseo, además mientras Odiseo está cautivo un montón de pretendientes acosan a Penélópe para que se case con uno de ellos mientras acaban las riquezas e invaden sin irse, Atenea disfrazada logra convencer a Telémaco para ser valiente.  </td>
+        <td>  Hermes llega para informarle a la ninfa Calipso que deje ir a Odiseo, construye una balsa y finalmente Odiseo logra escapar de la isla, sin embargo Poseidón con ayuda de la diosa Ino destruye la balsa de Odiseo dejandolo naufraguear en el mar, pero Odiseo no fallece, logra llegar a las costas de la isla Esqueria, La princesa Nausícaa lo encuentra en la orilla de la playa y lo lleva al reino de los feaceos donde Odiseo es presentado al rey, sin embargo Odiseo no revela su identidad, solamente dice que necesita volver a Ítaca, hacen una celebración entorno a Odiseo pero al final cantan una canción en honor a la guerra de Troya, es ahí cuando Odiseo se quiebra y empieza a llorar, teniendo que revelar quien es.  </td>
+        <td>  En ésta parte Odiseo comienza a contar sus recuerdos sobre lo que vivió, cuando se enfrenta a los Cicones, lotófagos y más importante cuando enfentó al ciclope Polifemo, hijo de poseidon, y lo deja ciego, lo que causa que la maldición caiga sobre Odiseo y no pueda regresar a casa, también cuenta cuando Odiseo y su tripulación recibieron un vino del dios Eolo, pero al abrirlo los devolvió al inicio, y cuando al ir a la isla de Cirse todos sus hombres fueron transformados en cerdos, además cuenta como fue al hades en donde habla con su madre muerta, agamenón y Aquiles, y también el final, cuando pierde finalmente a todos sus hombres por comer las vacas del sol.  </td>
+        <td>  Odiseo regresa a Ítaca mientras duerme gracias a los Feaceos y no cauando despierta Atenea le cambia de apariencia a la de un mendigo para que pueda ver quien es realmente fiel y leal, Telémaco regresa a Ítaca evitando la emboscada gracias a la información de Atenea, Odiseo va al hogar de su más fiel sirviente aún disfrazado, Eumeo lo recibe perfectamente mostrando su lealtad y finalmente se reencuentra con su hijo Telémaco y empiezan a planear la masacre de los pretendientes, después vuelve a su hogar, aun disfrazado el único que lo reconoce es su perro Argos, sin embargo muere después de no haber visto a su dueño por 20 años, la anciana nodriza le lava los pies a Odiseo y lo reconoce por una cicatriz en la rodilla, aunque Odiseo le pide silencio.  </td>
+        <td>  Penélope sin saber que Odiseo está ahí propone un reto, va a casarse con quien sea capaz de tensar la cierda del arco de Odiseo y pueda disparar a través de 12 hachas, obviamante nadie logra hacerlo, sin embargo Odiseo disfrazado lo logra con facilidad, finalmente se quita el disfraz y junto a Telémaco empiezan a masacrar a todos los pretendientes, Penélope reconoce a Odiseo y le pide como última prueba que mueva la cama, pero Odiseo revela algo que solo sabría algo y finalmente se abrazan, finalmente las almas de los pretendientes van al hades, y los familiares buscan venganza, pero gracias a Atenea logra haber paz  </td>
+
+    </tr>
+    
+
+</table>
+
+</article>
+    <article class="card card-dark shadow-lg mb-5 border-danger">
+    <div class="card-body p-5">
+      <h2 id="S2" class="card-title"> <em>  TEMAS PRINCIPALES  </em> </h2>
+      <p id="inter" class="lead"> La odisea explora temas como la astucia, la perseverancia, la hospitalidad y el destino. <br>
+        Estos temas se manifiestan a través de las acciones del protagonista Odiseo y su interacción con los demás personajes. <br>
+        La astucia de Odiseo se muestra en sus habilidades para engañar a sus enemigos y superar obstáculos. <br>
+        La perseverancia se refleja en su determinación para regresar a casa a pesar de los desafíos. <br>
+        La hospitalidad es un tema central que se relaciona con el trato que Odiseo recibe de otros personajes. <br>
+        El destino es una fuerza que guía los acontecimientos del poema, influyendo en el comportamiento de los personajes. </p>
+    </div>
+  </article>
+</div>
+</div>
+</section>
+
+<img src="https://images.librotea.com/uploads/media/2023/07/21/odisea_3.jpeg" alt="LA ODISEA" class="img-fluid rounded shadow-lg mx-auto d-block mb-5" style="max-width: 500px; border: 3px solid white;">
+
+<footer class="A bg-danger text-white py-5 mt-auto">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <h3 id="INFO" class="text-center mb-4"> <strong> <em> INFORMACIÓN DEL AUTOR </em> </strong> </h3>
+        <div class="card card-dark shadow border-0">
+          <div class="card-body text-center p-4">
+            <p id="LINK" class="mb-0">Esta página fue creada gracias a la información brindada por: 
+            <ul class="list-unstyled mb-3">
+              <li><a href="https://es.wikipedia.org/wiki/Odisea" class="text-warning text-decoration-none fw-bold">INFORMACIÓN EXTRAIDA DE WIKIPEDIA</a></li>
+              <li><a href="https://lecturaexpress.com/blog/la-odisea/" class="text-warning text-decoration-none fw-bold">INFORMACIÓN EXTRAIDA DE LECTURAEXPRESS</a></li>
+            </ul>
+            Julián David Ramírez Alfonso, correo: judaraal2010@gmail.com, contacto: 318 458 0859 - FOOTER
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+  </div>
+</body>
+</html>
